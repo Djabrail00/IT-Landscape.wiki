@@ -24,5 +24,5 @@ Dockerfile is eigenlijk nodig om een Docker-container aan te maken maar je kan o
 Hieronder, op de screenshot, zie je een voorbeeld van een Dockerfile en er staat ook wat elke lijn doet.
 ![Schermafbeelding 2025-05-20 200321](https://github.com/user-attachments/assets/536b0ba6-667b-440f-a9b4-5e10bf44087a)
 
-### Wat is een Dockercompose?
-
+### 1.4 Wat is een Dockercompose?
+Een dockercompose is heel handig voor een project met meerdere onderdelen. Laat ons zeggen je project heeft een databank en/of webserver, dan kan je ze allebij gemakkelijk samen opstarten met dockercompose en moet je ze niet handmatig opstarten. 

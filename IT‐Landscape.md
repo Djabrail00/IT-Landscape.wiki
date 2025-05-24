@@ -55,6 +55,7 @@ In dit onderdeel leg ik uit hoe ik mijn cv-pagina heb aangemaakt in Grav.
 2. Maak daar een nieuwe map aan, bijvoorbeeld **03.cv**
 
 3. In deze map maak je een bestand aan met de naam **default.md**. Dit is het Markdown-bestand waarin je de inhoud van je cv schrijft.
+
 ![Schermafbeelding 2025-05-24 223452](https://github.com/user-attachments/assets/1acc27dc-7926-4576-bf02-f0fe9591108c)
 
 4. Voeg nu je cv-inhoud toe aan default.md

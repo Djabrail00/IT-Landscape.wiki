@@ -26,3 +26,46 @@ Hieronder, op de screenshot, zie je een voorbeeld van een Dockerfile en er staat
 
 ### 1.4 Wat is een Dockercompose?
 Een dockercompose is heel handig voor een project met meerdere onderdelen. Laat ons zeggen je project heeft een databank en/of webserver, dan kan je ze allebij gemakkelijk samen opstarten met dockercompose en moet je ze niet handmatig opstarten. 
+
+## 2.CMS
+### 2.1 Mijn CMS keuze
+Voor dit project heb ik gekozen voor Grav als CMS. Grav is een flat-file CMS dat eenvoudig te gebruiken is en zeer geschikt is voor kleinere projecten, zoals dit CV-project.
+
+Een belangrijk voordeel van Grav is dat het geen databank nodig heeft, waardoor de installatie en het beheer een stuk eenvoudiger zijn dan bij traditionele CMS’en zoals WordPress.
+
+Ik heb Grav gebruikt in combinatie met Visual Studio Code als editor. De bestandenstructuur is overzichtelijk en de content wordt geschreven in Markdown, wat het bewerken van pagina’s erg toegankelijk maakt.
+
+### 2.2 Opstart-instructies
+Nu ga ik jullie stapsgewijs uitleggen hoe je Grav moet opstarten in VSCode. Ten eerste maak je een nieuwe map aan voor je project en open je je map in de VSCode. Daarnaast kan je ook Docker Desktop direct openen. 
+
+Dan maak je Docker Compose file aan in je map in de VSCode. Onderaan in de screenshot kan je zien hoe je die file noemt en wat er in verband met de code moet staan.
+![Schermafbeelding 2025-05-24 231148](https://github.com/user-attachments/assets/8e2d6bba-4c7d-48a2-ab24-d52430f88134)
+
+Daarna schrijf je dit lijn in de Git Bash namelijk 'docker-compose up -d' (Je Docker Desktop moet open staan). 
+![Schermafbeelding 2025-05-24 222803](https://github.com/user-attachments/assets/a2d3738c-8b25-4703-9251-b1bc1a622c40)
+
+Nadat je het in de bash hebt getypt en als het succesvol is geïnstalleerd, zie je een nieuwe map verschijnen naast je docker-compose genaamd "grav-data".
+![Schermafbeelding 2025-05-24 231641](https://github.com/user-attachments/assets/053f2bf7-50d7-43de-a2ad-cac9d3463892)
+
+
+### 2.3 Mijn cv pagina
+In dit onderdeel leg ik uit hoe ik mijn cv-pagina heb aangemaakt in Grav.
+
+1. Navigeer in je projectstructuur naar de map: **grav-data/www/user/pages**
+2. Maak daar een nieuwe map aan, bijvoorbeeld **03.cv**
+
+3. In deze map maak je een bestand aan met de naam **default.md**. Dit is het Markdown-bestand waarin je de inhoud van je cv schrijft.
+![Schermafbeelding 2025-05-24 223452](https://github.com/user-attachments/assets/1acc27dc-7926-4576-bf02-f0fe9591108c)
+
+4. Voeg nu je cv-inhoud toe aan default.md
+![Schermafbeelding 2025-05-24 232704](https://github.com/user-attachments/assets/14ae6233-fa36-4874-8690-edf5d9877eb8)
+
+5. Ga daarna terug naar Docker Desktop. Als alles goed is gegaan, is de container al gestart. Je kunt nu je website openen via de link in Docker Desktop (meestal op poort 8080).
+![Schermafbeelding 2025-05-24 232900](https://github.com/user-attachments/assets/0e48cbfe-b6ee-49ff-a412-af9dcc44165c)
+
+Bij de eerste keer dat je de site bezoekt, kan het zijn dat je eerst een admin-account moet aanmaken. Dit gebeurt omdat er nog geen beheerdersprofiel bestaat.
+Na het aanmaken van je account zie je de startpagina verschijnen:
+![Schermafbeelding 2025-05-24 225022](https://github.com/user-attachments/assets/cb5e44f2-eae3-4aaa-955a-e4b9e99be2b1)
+In het menu bovenaan zie je nu "Curriculum Vitae" staan. Als je daarop klikt, wordt je doorgestuurd naar je cv-pagina. Zo ziet mijn pagina eruit:
+![Schermafbeelding 2025-05-24 225119](https://github.com/user-attachments/assets/5789c224-e0a9-4203-8e1a-e5a15bc01456)
+

@@ -78,6 +78,24 @@ Het wordt ook door beroemde bedrijven, hier zijn er enkele van:
 * Ebay: Ebay gebruikt MongoDB om zoekgeschiedenis en productinformatie op te slaan
 
 ### 3.2 Installatie 
+Om een MongoDB container te maken met docker gaan we terug een nieuwe map aanmaken en die map openen in VSCode. Daarna ga je ook nieuwe Docker compose aanmaken in je map en kan je dezelfde code nemen zoals bij de screenshot.
+![Schermafbeelding 2025-05-25 180038](https://github.com/user-attachments/assets/ee4326f3-c7d5-4211-9a40-8dc50236bf1e)
+
+Daarna moet je een nieuwe terminal aanmaken en schrijf je dit lijn: docker-compose up -d
+Nadat het succesvol is voltooid, kan je ook mongodb zien voorkomen bij de containers van Docker Desktop. 
+
+### 3.3 Beheer
+Er zijn verschillende methodes om de database te beheren maar ik ga het langs de CLI doen van de VSCode. Dus je gaat in de terminal dit regel typen: docker exec -it mongodb mongosh -u admin -p admin123 (Als je de username en password hebt verandert op docker compose, ga je hier dan ook moeten veranderen).
+![Schermafbeelding 2025-05-25 215626](https://github.com/user-attachments/assets/7a174d75-4456-44ff-a826-51c18f71ad91)
+
+Als alles correct is gedaan, zal je je nu in de MongoDB omgeving bevinden. Hier zijn enkele basis commando's voor het gebruiken van MongoDB:
+* **use mijnDB**: Met dit code ga je naar een databank en kan je in die omgeving nieuwe gegevens aanmaken of te wel aanvragen
+* **db.mijnCollectie.insertOne({ naam: "Jon", taal: "Nederlands" })**: Dit gaat gegevens toevoegen aan een collectie in dit geval is het _mijnCollectie_.
+* **db.mijnCollectie.find()**: Dit gaat je alle gegevens van _mijnCollectie_ terug geven. 
+
+Op de afbeelding kan je ook zien hoe ik het gedaan
+![Schermafbeelding 2025-05-25 223001](https://github.com/user-attachments/assets/5c078d7b-9016-41c2-8675-d1654a8a0caa)
+
 
 
 

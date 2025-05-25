@@ -70,3 +70,15 @@ Na het aanmaken van je account zie je de startpagina verschijnen:
 In het menu bovenaan zie je nu "Curriculum Vitae" staan. Als je daarop klikt, wordt je doorgestuurd naar je cv-pagina. Zo ziet mijn pagina eruit:
 ![Schermafbeelding 2025-05-24 225119](https://github.com/user-attachments/assets/5789c224-e0a9-4203-8e1a-e5a15bc01456)
 
+## 3. MongoDB
+### 3.1 Inleiding 
+MongoDB is een NoSQL-database die de gegevens in document-georiënteerd formaat opslaat, namelijk BSON (vergelijkbaar met JSON). Dit database gaat in plaats van rijen en tabellen zoals bij relationele database (zoals MySQL), gebruikt MongoDB collections en documents om de gegevens op te slaan.
+Het wordt ook door beroemde bedrijven, hier zijn er enkele van:
+* Adobe: Men gebruikt het voor cloud-base dataopslag
+* Ebay: Ebay gebruikt MongoDB om zoekgeschiedenis en productinformatie op te slaan
+
+### 3.2 Installatie 
+
+
+
+

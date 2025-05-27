@@ -139,7 +139,12 @@ Ik ga eerst beginnen met **Docker Image** Dus als je op de **Configure** knopje 
 Dan zie je in het map <je-map>/.github/workflow nieuwe bestand komen staan namelijk docker-image.yml
 ![Schermafbeelding 2025-05-27 145611](https://github.com/user-attachments/assets/0a6ae265-3aed-4e69-a956-4f11819cf3ba)
 
-Nadat je dezelfde doet voor de andere action **Publish Docker Container**, ben je klaar met het aanmaken van CI/CD pipe.
+Nadat je dezelfde doet voor de andere action **Publish Docker Container**, kan je bij **Actions **zien dat er iets gemaakt of aangepast is. 
+![Schermafbeelding 2025-05-27 162602](https://github.com/user-attachments/assets/3040d052-82c1-472e-8e66-d5acc7f0e2f2)
+
+Als je nu naar de **Code **sectie gaat, zie je aan de rechterkant **Packages** staan met de naam van je repository. Als je op die package drukt, wordt er nieuwe pagina geopend en staat er alle soort informatie op die pagina. Voor mij zegt men dat het te lang neemt waardoor de pagina niet laadt. 
+![Schermafbeelding 2025-05-27 163502](https://github.com/user-attachments/assets/ce7dd38a-c364-4c40-857c-7dc3e1726cec)
+
 
 
 

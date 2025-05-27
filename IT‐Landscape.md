@@ -96,6 +96,53 @@ Als alles correct is gedaan, zal je je nu in de MongoDB omgeving bevinden. Hier 
 Op de afbeelding kan je ook zien hoe ik het gedaan
 ![Schermafbeelding 2025-05-25 223001](https://github.com/user-attachments/assets/5c078d7b-9016-41c2-8675-d1654a8a0caa)
 
+## 4. CI/CD
+### 4.1 Inleiding
+CI/CD staat voor:
+* CI: Continious Integration
+* CD: Continious Deployment
+
+Dit is een soort van proces die je project gaat testen, builden en deployen elke keer wanneer je je code verandert. CI gaat je code testen en gebuild in een Docker-image. Terwijl CD je code online gaat deployen (bv: naar een server, cloud,...)
+
+### Opdracht
+Nu om te starten, moest ik een app hebben en we hadden het eentje als cadeau gekregen, je kan het ook nemen uit dit website: **https://docs.docker.com/get-started/02_our_app/**
+In dit website vind je al de informatie over hoe je die app in je VSCode moet zetten.
+
+Dus ik had een nieuwe map aangemaakt en die geopend op VSCode, nadien moet je de stappenplan volgen van de website om de code naar je werkomgeving te kopiëren . Dan moet je een dockerfile aanmaken met dezelfde code zoals op de screenshot.
+![Schermafbeelding 2025-05-27 140547](https://github.com/user-attachments/assets/ce41df22-9bc0-4b32-b96d-458e0f387391)
+
+Je moet dan een nieuwe terminal openen en dit lijn typen: **docker build -t getting-started .**
+![Schermafbeelding 2025-05-27 140805](https://github.com/user-attachments/assets/5c928a49-58eb-483f-871a-8521271dc8ec)
+
+Met dit lijn maak je een image aan in je Docker Desktop dus vergeet niet de Docker programma te openen anders gaat het niet lukken.
+Nadat het succesvol aangemaakt is, kun je nieuwe image zien staan met naam **getting-started**
+![Schermafbeelding 2025-05-27 140908](https://github.com/user-attachments/assets/854d6bfe-c20a-4c67-b32d-262a6897dd9d)
+
+
+Daarna moet je ook een container maken ervoor, ik persoonlijk heb het langs de Docker Desktop gemaakt (zie screenshot)
+![Schermafbeelding 2025-05-27 143248](https://github.com/user-attachments/assets/15331c73-bf18-4fe4-a2e1-d68568dafd63)
+
+
+Nadat je het hebt aangemaakt, heb je ook een container en kan je je site bekijken. Ik heb een Todo-list app.
+![Schermafbeelding 2025-05-27 141057](https://github.com/user-attachments/assets/57e0e47e-f868-4e4b-bac9-e9fc5a615742)
+
+
+Nadien heb ik mijn code ook naar mijn repository van IT-Landscape gepusht. Ik heb het gedaan zodat ik de CI/CD pipe kan aanmaken.
+Ten eerste gaan we naar de **Actions ** deel bij je repository en gaan we die 2 actions (zie screenshot) moeten configureren namelijk: **Docker Image** en **Publish Docker Container **
+![Schermafbeelding 2025-05-27 145510](https://github.com/user-attachments/assets/2f689dd9-fecf-4c6d-9cc5-ccd9d18bee10)
+
+
+Ik ga eerst beginnen met **Docker Image** Dus als je op de **Configure** knopje drukt, word er nieuwe file getoond en moet je rechts bovenaan op de knop **Commit Changes** drukken en wordt deze file naar je repo gecommit. 
+![Schermafbeelding 2025-05-27 145534](https://github.com/user-attachments/assets/487472c2-6182-4646-8ab9-f7359d48fa07)
+
+
+Dan zie je in het map <je-map>/.github/workflow nieuwe bestand komen staan namelijk docker-image.yml
+![Schermafbeelding 2025-05-27 145611](https://github.com/user-attachments/assets/0a6ae265-3aed-4e69-a956-4f11819cf3ba)
+
+Nadat je dezelfde doet voor de andere action **Publish Docker Container**, ben je klaar met het aanmaken van CI/CD pipe.
+
+
+
 
 
 

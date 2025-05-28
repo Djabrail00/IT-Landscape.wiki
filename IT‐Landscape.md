@@ -145,6 +145,33 @@ Nadat je dezelfde doet voor de andere action **Publish Docker Container**, kan j
 Als je nu naar de **Code **sectie gaat, zie je aan de rechterkant **Packages** staan met de naam van je repository. Als je op die package drukt, wordt er nieuwe pagina geopend en staat er alle soort informatie op die pagina. Voor mij zegt men dat het te lang neemt waardoor de pagina niet laadt. 
 ![Schermafbeelding 2025-05-27 163502](https://github.com/user-attachments/assets/ce7dd38a-c364-4c40-857c-7dc3e1726cec)
 
+## 5. Odoo
+### 5.1 Mijn ervaring met odoo
+Ik en mijn klasgenoot hadden samen op zijn computer een nieuwe account gemaakt en enkele (waren enkele problemen met odoo server dus moest ik met het samenwerken). 
+Ten eerste gingen wij naar de planning app. We hadden hierin enkele mensen toegevoegd en elk een taak meegegeven voor een dag.
+![3 planning voor werknemers](https://github.com/user-attachments/assets/54e290b4-85af-4db4-a2b2-fd189222de12).
+
+Nadien gingen we zien wat je bij **Wagenpark **kan doen. We hadden dan 3 nieuwe auto's aangemaakt en we hadden ze dan ook geregistreerd.
+![3 auto's](https://github.com/user-attachments/assets/d934f97b-b7ce-4b0f-82ee-27024783a9da)
+
+Daarna hadden we ook gekeken wat **Verlof **app doet. Hierin kan je aan je bedrijf melden dat je een verlofdag wilt nemen en kan je ook de oorzaak van je verlof meedelen. Wij hadden dan één verlofdag aangevraagd en ook de reden ervoor toegevoegd.
+![3 verlof](https://github.com/user-attachments/assets/5998fd77-3a7f-406e-9fbd-7667993588fa)
+
+Bij de **Medewerkers** afdeling kan je eender welke medewerk toevoegen of de informatie over een medewerker te weten komen. Ik en mijn klasgenoot hadden er in totaal 4 nieuwe medewerkers toegevoegd (zie screenshot).
+![3 werknemers](https://github.com/user-attachments/assets/e5110a7e-034e-4a01-8924-8fb083daa182)
+
+Dan gingen we ook kijken wat we bij **Aanwezigheid** afdeling kunnen doen. Daar zie je alle medewerkers staan en kan je dan zeggen of de medewerkers voor een afspraak/meeting aanwezig waren. 
+![Aanwezigheid](https://github.com/user-attachments/assets/e5fd432c-1b99-4362-8391-35372e8e02f1)
+
+Als administrator kan je dan ook een **To-dolijst** aanmaken. Je ziet een wekelijkse kalender staan en kan je taken uitdelen voor je medewerkers of voor jezelf. Je kan op screenshot zien hoe wij het hadden gedaan.
+![Todo Lijst](https://github.com/user-attachments/assets/80678c94-9219-45a9-9335-2c70a49f6e1c)
+
+### 5.2 Mening
+Ik denk dat odoo en must is voor elke bedrijf omdat het alle benodigde apps heeft om alles in de ogen te houden zo wel voor de medewerkers als voor de baas.
+
+
+
+
 
 
 
